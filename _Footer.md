@@ -1,0 +1,1 @@
+Footer page of my wiki
